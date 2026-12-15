@@ -1,0 +1,10 @@
+
+/RGB/
+/SCANet-main/data/
+/SCANet-main/output/
+/SCANet-main/pretrained_models/
+*.pth*
+*.pt
+*.zip
+__pycache__/
+.idea/
